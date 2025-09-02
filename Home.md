@@ -59,15 +59,6 @@ This approach ensures:
 
 ---
 
-## 🔄 How It Works (Simplified Flow)
-1. **Receiver** creates a session → Session ID + token generated.  
-2. A **QR code** is displayed containing the session details.  
-3. **Sender** scans QR code and joins the session.  
-4. Devices use the **signaling server** to exchange metadata (offer, answer, ICE candidates).  
-5. Once connected, files are transferred via **WebRTC DataChannel**.  
-
----
-
 ## ✅ Advantages
 - **Speed:** Direct transfers without uploading to third-party servers.  
 - **Privacy:** Data stays between sender and receiver.  
@@ -76,36 +67,11 @@ This approach ensures:
 
 ---
 
-## 🔮 Future Security Enhancements (Suggestions)
-1. **End-to-End Encryption (E2EE)**  
-   - Add an application-level encryption layer on top of WebRTC encryption.  
+## 🔒 System Architecture Graphical Analysis
+![System_Architecture](https://github.com/user-attachments/assets/ae7c31f4-826c-4c72-8c16-662567a4ae21)
 
-2. **Password-Protected Sessions**  
-   - Require a short passphrase in addition to ID/token.  
+## 🔒 User Workflow Graphical Analysis
+![User_Workflow](https://github.com/user-attachments/assets/493866be-a7af-478e-a129-c9a06d752241)
 
-3. **One-Time Session Links**  
-   - Ensure QR codes/session links are valid for single use only.  
 
-4. **Automatic Session Expiry**  
-   - Sessions expire after inactivity (e.g., 10 minutes).  
 
-5. **Audit Logging (Enterprise Use)**  
-   - Log session creation/join events without storing file contents.  
-
-6. **Stronger Authentication with JWT**  
-   - Fully integrate JWT validation with external identity providers.  
-
----
-
-## 📊 Recommended Diagrams
-To better understand the system, the following diagrams are suggested:
-- **System Architecture Diagram (Block Diagram / Directed Graph)**  
-- **User Workflow Diagram (Flowchart)**  
-- **Sequence Diagram (UML)**  
-- **Component Diagram**  
-- **Data Flow Diagram**  
-- **Deployment Diagram**  
-
-### Example Prompts for Diagram Generation
-
-#### 1. System Architecture (Directed Graph / Block Diagram)
